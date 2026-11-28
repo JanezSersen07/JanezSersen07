@@ -15,10 +15,16 @@ La tienda online de mi emprendimiento, hecha desde cero. Más de 180 productos c
 **Sitio:** [ver online](https://janezsersen07.github.io/catalogo-mateverso/) · **Código:** [ver repositorio](https://github.com/JanezSersen07/catalogo-mateverso)
 
 ### 🧾 Sistema de ventas Mateverso
-El programa con el que llevo las cuentas de mi emprendimiento, hecho en **C#**. Empezó como un programa de consola que reemplazó mi planilla de Google Sheets y hoy tiene base de datos **SQLite** (con migración automática desde los CSV y copias de seguridad diarias), catálogo de productos con costos, reportes por mes y por producto con exportación a Excel, y un **panel web** (API con ASP.NET Core) para cargar y mirar ventas desde el navegador. Tiene más de 160 pruebas automáticas con xUnit que corren solas en GitHub Actions.
+El programa con el que llevo las cuentas de mi emprendimiento, hecho en **C#**. Empezó como un programa de consola que reemplazó mi planilla de Google Sheets y hoy tiene base de datos **SQLite** (con migración automática desde los CSV y copias de seguridad diarias), catálogo de productos con costos, reportes por mes y por producto con exportación a Excel, y un **panel web** (API con ASP.NET Core) para cargar, editar y mirar ventas, gestionar el catálogo y las copias de seguridad desde el navegador. Tiene más de 170 pruebas automáticas con xUnit que corren solas en GitHub Actions.
 
 **Tecnologías:** C#, .NET, SQLite, ASP.NET Core, xUnit, GitHub Actions, HTML, CSS, JavaScript
 **Código:** [ver repositorio](https://github.com/JanezSersen07/sistema-pedidos-mateverso)
+
+### 📈 Análisis de ventas de Mateverso
+Script en Python que lee la base de datos de mi sistema de ventas y genera un dashboard con cifras clave, conclusiones calculadas por código, evolución por mes, productos que más ganancia dejan, productos que se compran juntos y pedidos pendientes. Abre la base en modo solo lectura y mis datos reales no se publican: el repo incluye solo un ejemplo con datos inventados.
+
+**Tecnologías:** Python, pandas, matplotlib, SQLite
+**Código:** [ver repositorio](https://github.com/JanezSersen07/analisis-ventas-mateverso)
 
 ### 🗄️ Base de datos Mateverso (Oracle SQL y PL/SQL)
 Base de datos relacional para un emprendimiento de ventas: modelo con claves y restricciones, vista de ganancias y 11 consultas (JOIN, GROUP BY, subconsultas, funciones de ventana). En PL/SQL incluye procedimientos, función y triggers que validan y descuentan el stock, guardan el historial de precios y devuelven el stock al cancelar una venta, además de un paquete de reportes con cursores.
