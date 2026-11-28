@@ -9,15 +9,15 @@ Además de estudiar, tengo mi propio emprendimiento, **[Mateverso](https://janez
 ## 🚀 Proyectos
 
 ### 🛍️ Catálogo Mateverso
-La tienda online de mi emprendimiento, hecha desde cero. Más de 180 productos con fotos reales, buscador, filtro por categoría y sección de temporada. Cada producto tiene sus variantes con foto propia, y el cliente arma su pedido en un carrito que se envía por WhatsApp. Cada producto tiene su link directo para compartir. Se mantiene editando un solo archivo JSON.
+La tienda online de mi emprendimiento, hecha desde cero. Más de 180 productos con fotos reales, buscador, filtro por categoría, orden por precio y sección de temporada. Cada producto tiene sus variantes con foto propia, su link directo para compartir y su propia página para que Google lo encuentre (SEO con sitemap, publicado con GitHub Actions). El cliente arma su pedido en un carrito que se envía por WhatsApp. Se mantiene editando un solo archivo JSON.
 
-**Tecnologías:** HTML, CSS, JavaScript (fetch, async/await, localStorage)
+**Tecnologías:** HTML, CSS, JavaScript (fetch, async/await, localStorage), Python, GitHub Actions
 **Sitio:** [ver online](https://janezsersen07.github.io/catalogo-mateverso/) · **Código:** [ver repositorio](https://github.com/JanezSersen07/catalogo-mateverso)
 
 ### 🧾 Sistema de ventas Mateverso
-Programa de consola en **C#** que uso para llevar las ventas de mi emprendimiento: reemplazó mi planilla de Google Sheets. Importa la planilla, guarda los datos en archivos, controla el estado de cada venta (pedido, pagado, entregado) y calcula ganancias por mes y por medio de pago. Tiene un catálogo de productos con costos, busca y filtra ventas, y arma un reporte de los productos más vendidos.
+El programa con el que llevo las cuentas de mi emprendimiento, hecho en **C#**. Empezó como un programa de consola que reemplazó mi planilla de Google Sheets y hoy tiene base de datos **SQLite** (con migración automática desde los CSV y copias de seguridad diarias), catálogo de productos con costos, reportes por mes y por producto con exportación a Excel, y un **panel web** (API con ASP.NET Core) para cargar y mirar ventas desde el navegador. Tiene más de 160 pruebas automáticas con xUnit que corren solas en GitHub Actions.
 
-**Tecnologías:** C#, programación orientada a objetos, manejo de archivos CSV
+**Tecnologías:** C#, .NET, SQLite, ASP.NET Core, xUnit, GitHub Actions, HTML, CSS, JavaScript
 **Código:** [ver repositorio](https://github.com/JanezSersen07/sistema-pedidos-mateverso)
 
 ### 🗄️ Base de datos Mateverso (Oracle SQL y PL/SQL)
@@ -27,10 +27,10 @@ Base de datos relacional para un emprendimiento de ventas: modelo con claves y r
 **Código:** [ver repositorio](https://github.com/JanezSersen07/base-de-datos-mateverso)
 
 ### ⚽ Argentina en la historia: análisis de datos
-Análisis en Python de más de 49.900 partidos de selecciones de fútbol (1872–2026): cómo le fue a Argentina por década, sus máximos goleadores y cómo se compara con otras selecciones, con un ranking histórico, los Mundiales y los cruces contra rivales como Brasil y Uruguay. Incluye limpieza de datos, visualizaciones y una sección de limitaciones del dataset.
+Análisis en Python de más de 49.900 partidos de selecciones de fútbol (1872–2026): cómo le fue a Argentina por década, sus máximos goleadores y cómo se compara con otras selecciones, con un ranking histórico, los Mundiales y los cruces contra rivales como Brasil y Uruguay. Incluye limpieza de datos, visualizaciones, una sección de limitaciones del dataset y un **dashboard interactivo** para explorar los resultados.
 
-**Tecnologías:** Python, pandas, matplotlib, Google Colab
-**Notebook:** [ver en Colab](https://colab.research.google.com/github/JanezSersen07/analisis-seleccion-argentina/blob/main/analisis-argentina.ipynb) · **Código:** [ver repositorio](https://github.com/JanezSersen07/analisis-seleccion-argentina)
+**Tecnologías:** Python, pandas, matplotlib, Google Colab, JavaScript
+**Dashboard:** [ver online](https://janezsersen07.github.io/analisis-seleccion-argentina/) · **Notebook:** [ver en Colab](https://colab.research.google.com/github/JanezSersen07/analisis-seleccion-argentina/blob/main/analisis-argentina.ipynb) · **Código:** [ver repositorio](https://github.com/JanezSersen07/analisis-seleccion-argentina)
 
 ### 🔗 Links de Mateverso
 Página de links del emprendimiento, pensada para el celular: catálogo, WhatsApp y redes en un solo lugar, con vista previa al compartirla.
@@ -38,21 +38,28 @@ Página de links del emprendimiento, pensada para el celular: catálogo, WhatsAp
 **Tecnologías:** HTML, CSS
 **Sitio:** [ver online](https://janezsersen07.github.io/links-mateverso/) · **Código:** [ver repositorio](https://github.com/JanezSersen07/links-mateverso)
 
+### 🌐 Mi portfolio web
+La página con todos mis proyectos en un solo lugar, hecha a mano con HTML y CSS, sin librerías. Se adapta al celular y al modo oscuro.
+
+**Tecnologías:** HTML, CSS, GitHub Pages
+**Sitio:** [ver online](https://janezsersen07.github.io/) · **Código:** [ver repositorio](https://github.com/JanezSersen07/JanezSersen07.github.io)
+
 ---
 
 ## 🛠️ Tecnologías
 
-- **Lenguajes:** C#, JavaScript, Python, PHP, SQL (Oracle PL/SQL)
-- **Web:** HTML, CSS
+- **Lenguajes:** C#, JavaScript, Python, PHP, SQL (Oracle PL/SQL, SQLite)
+- **Web:** HTML, CSS, ASP.NET Core
 - **Datos:** pandas, matplotlib
 - **Mobile:** React Native con Expo
+- **Calidad y automatización:** pruebas con xUnit, GitHub Actions
 - **Herramientas:** Git, GitHub, GitHub Pages, Visual Studio, VS Code
 
 ---
 
 ## 📚 Estoy aprendiendo
 
-Programación orientada a objetos y estructuras de datos, bases de datos con Oracle, análisis de datos, y metodología de sistemas. Voy sumando proyectos al portfolio a medida que avanzo en la carrera.
+Programación orientada a objetos y estructuras de datos, bases de datos con Oracle y SQLite, análisis de datos, pruebas automáticas y metodología de sistemas. Voy sumando proyectos al portfolio a medida que avanzo en la carrera.
 
 ---
 
