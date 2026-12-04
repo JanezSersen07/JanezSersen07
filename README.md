@@ -17,9 +17,17 @@ La tienda online de mi emprendimiento, hecha desde cero. Más de 180 productos c
 ### 🧾 Sistema de ventas Mateverso
 El programa con el que llevo las cuentas de mi emprendimiento, hecho en **C#**. Empezó como un programa de consola que reemplazó mi planilla de Google Sheets y hoy tiene base de datos **SQLite** (con migración automática desde los CSV y copias de seguridad diarias), catálogo de productos con costos, reportes por mes y por producto con exportación a Excel, y un **panel web** (API con ASP.NET Core) para cargar, editar y mirar ventas, gestionar el catálogo y las copias de seguridad desde el navegador. Tiene más de 170 pruebas automáticas con xUnit que corren solas en GitHub Actions.
 
+<<<<<<< HEAD
 **Tecnologías:** C#, .NET, SQLite, ASP.NET Core, xUnit, GitHub Actions, HTML, CSS, JavaScript
 **Código:** [ver repositorio](https://github.com/JanezSersen07/sistema-pedidos-mateverso)
 
+=======
+Se descarga listo para usar en Windows (sin instalar nada) y trae un modo demo con datos inventados.
+
+**Tecnologías:** C#, .NET, SQLite, ASP.NET Core, xUnit, GitHub Actions, HTML, CSS, JavaScript
+**Código:** [ver repositorio](https://github.com/JanezSersen07/sistema-pedidos-mateverso) · **Probalo:** [descargar demo para Windows](https://github.com/JanezSersen07/sistema-pedidos-mateverso/releases/latest)
+
+>>>>>>> e636a45 (Enlace a la demo del sistema de ventas)
 ### 📈 Análisis de ventas de Mateverso
 Script en Python que lee la base de datos de mi sistema de ventas y genera un dashboard con cifras clave, conclusiones calculadas por código, evolución por mes, productos que más ganancia dejan, productos que se compran juntos y pedidos pendientes. Abre la base en modo solo lectura y mis datos reales no se publican: el repo incluye solo un ejemplo con datos inventados.
 
